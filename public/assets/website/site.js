@@ -25,16 +25,16 @@ document.addEventListener("click", (event) => {
 });
 const screens = {
   today: {
-    alt: "Today screen with a sample Spanish-learning plan, daily completion controls, and a completed habit",
+    alt: "Today shows a walking habit, its two-minute alternative, and the button to mark it complete",
   },
   journey: {
-    alt: "Journey screen showing sample monthly consistency, a habit calendar, and milestone progress",
+    alt: "Journey shows a saved next step with its suggested days and an Add to my plan button",
   },
   coach: {
-    alt: "Coach screen with Talk to Coach, remaining free check-ins, and an expanded weekly read",
+    alt: "Coach suggests drinking a glass of water and previews the days and two-minute version before you add it",
   },
   plan: {
-    alt: "Version 1.5 plan review showing a Spanish-learning habit, daily schedule, two-minute alternative, and Start button",
+    alt: "Plan review for reading one page after breakfast, with a two-minute alternative and options to start today or January 1",
   },
 };
 const screenStatus = document.getElementById("screen-status");
@@ -43,7 +43,7 @@ for (const button of document.querySelectorAll("[data-screen]"))
   button.addEventListener("click", async () => {
     const token = ++selection;
     const key = button.dataset.screen;
-    const src = "/assets/website/screen-" + key + "-v6.png";
+    const src = "/assets/website/screen-" + key + "-v7.png";
     const img = new Image();
     img.src = src;
     try {

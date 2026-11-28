@@ -50,7 +50,7 @@ const cards = [
 const dataImage = async (name) =>
   `data:image/png;base64,${(await readFile(path.join(assets, name))).toString("base64")}`;
 const logo = await dataImage("app-logo.png");
-const screen = await dataImage("screen-plan-v5.png");
+const screen = await dataImage("screen-plan-v7.png");
 const escape = (value) =>
   value
     .replaceAll("&", "&amp;")
