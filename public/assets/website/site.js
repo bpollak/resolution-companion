@@ -25,15 +25,19 @@ document.addEventListener("click", (event) => {
 });
 const screens = {
   today: {
+    file: "screen-today-v7.png",
     alt: "Today shows a walking habit, its two-minute alternative, and the button to mark it complete",
   },
   journey: {
-    alt: "Journey shows a saved next step with its suggested days and an Add to my plan button",
+    file: "screen-journey-0b1441eed9c7.png",
+    alt: "Journey’s November calendar with several runs of completed days in green and a summary of the current streak",
   },
   coach: {
+    file: "screen-coach-v7.png",
     alt: "Coach suggests drinking a glass of water and previews the days and two-minute version before you add it",
   },
   plan: {
+    file: "screen-plan-v7.png",
     alt: "Plan review for reading one page after breakfast, with a two-minute alternative and options to start today or January 1",
   },
 };
@@ -43,7 +47,7 @@ for (const button of document.querySelectorAll("[data-screen]"))
   button.addEventListener("click", async () => {
     const token = ++selection;
     const key = button.dataset.screen;
-    const src = "/assets/website/screen-" + key + "-v7.png";
+    const src = "/assets/website/" + screens[key].file;
     const img = new Image();
     img.src = src;
     try {
