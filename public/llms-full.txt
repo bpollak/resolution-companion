@@ -1,6 +1,6 @@
 # Resolution Companion: Full Product Brief
 
-Last updated: 2026-11-27
+Last updated: 2026-11-28
 
 ## Official identity
 
@@ -71,9 +71,9 @@ Current and historical release notes, including release status and feature detai
 
 ## Availability and pricing
 
-Resolution Companion AI is available on the Apple App Store for iPhone and iPad (listed as "Resolution: Habit Tracker"). The current version is 1.6.1, released November 11, 2026, which added a reminder time for each habit with Done right from the reminder, and now names a routine that fits the suggested time. The app can be downloaded and used for free; no credit card is required for the free tier.
+Resolution Companion AI is available on the Apple App Store for iPhone and iPad (listed as "Resolution: Habit Tracker"). The current version is 1.7.0 (released November 28, 2026). Coach suggests two or three steps toward a goal. You pick one to start, and Journey saves the others under Next steps. The app can be downloaded and used for free; no credit card is required for the free tier.
 
-For New Year's resolutions, a seasonal guide lives at https://resolutioncompanion.com/new-year. You can set up a resolution in advance and schedule it to begin on January 1, with a countdown until then. Nothing counts as missed before your start date.
+For New Year's resolutions, a seasonal guide lives at https://resolutioncompanion.com/new-year. You can set up a resolution in advance and schedule it to begin on January 1, with a countdown until then. You can opt in to a single notification at 8 a.m. on your start date. Nothing counts as missed before then.
 
 Free includes:
 
@@ -82,6 +82,7 @@ Free includes:
 - Journey calendar and progress tracking
 - 10 coaching check-ins per month
 - A free weekly review ritual
+- Your year story, including a recap of your first weeks
 
 Optional Premium subscriptions cost USD $2.99 per month or USD $24.99 per year, and include:
 
@@ -100,6 +101,7 @@ Resolution Companion is designed without an account requirement.
 - Resolution Companion does not sell user data or track users across apps.
 - The backend stores an anonymous device identifier and subscription status so purchases can be validated and restored.
 - AI conversations are sent over encrypted connections to OpenAI's API for real-time processing.
+- A next-step request includes the resolution or plan name, up to five habit titles, up to six saved-step titles, and an optional message.
 - Resolution Companion does not store AI conversation content on its servers.
 - OpenAI states that API data is not used to train its models. Additional provider details and retention disclosures are maintained in the official privacy policy.
 
@@ -117,11 +119,11 @@ Earlier progress remains visible in Your Story. The calendar, notes, comebacks, 
 
 ### Can a user edit the generated plan?
 
-Yes. Milestones and daily actions can be edited, including which days an action repeats. Premium also allows additional plans and milestones.
+Yes. Changing the days a habit repeats preserves past streaks. Adding a habit keeps milestone progress. Premium also allows additional plans and milestones.
 
 ### What is free?
 
-The free tier includes one plan, daily actions with two-minute alternatives, the Journey calendar and progress tracking, ten coaching check-ins each month, and a weekly review.
+The free tier includes one plan, daily actions with two-minute alternatives, the Journey calendar and progress tracking, ten coaching check-ins each month, a weekly review, and your year story, including a recap of your first weeks.
 
 ### How is a subscription canceled?
 

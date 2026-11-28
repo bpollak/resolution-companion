@@ -1,7 +1,7 @@
 [
   {
     "version": "1.7.0",
-    "status": "submitted",
+    "status": "released",
     "title": "Find the steps toward your goal",
     "summary": "Coach now helps you see the steps toward your resolution, start with one, and add the next when you are ready.",
     "appStoreNotes": [
@@ -30,7 +30,8 @@
         "availability": "Available to everyone."
       }
     ],
-    "submittedAt": "2026-11-27"
+    "submittedAt": "2026-11-27",
+    "releasedAt": "2026-11-28"
   },
   {
     "version": "1.6.1",

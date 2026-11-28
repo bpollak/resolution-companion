@@ -87,13 +87,13 @@ test("every template loads the shared script and stylesheets at their current ha
   }
 });
 
-test("new-year lays its steps out in the shared grid and shows the plan screenshot", () => {
+test("new-year lays its steps out in the shared grid and shows the January countdown screenshot", () => {
   const html = read("new-year.html");
   expect(html).toMatch(/class="steps-grid"/);
   expect(html.match(/class="step-card"/g)).toHaveLength(3);
   // Classes the shared stylesheets never defined.
   expect(html).not.toMatch(/class="(?:rule-label|step-number)"/);
-  const img = html.match(/<img\b[^>]*screen-plan-v6\.png[^>]*>/);
+  const img = html.match(/<img\b[^>]*screen-countdown-v7\.png[^>]*>/);
   expect(img).not.toBeNull();
   expect(img![0]).toMatch(/alt="[^"]{20,}"/);
   expect(img![0]).toMatch(/width="1206"/);
