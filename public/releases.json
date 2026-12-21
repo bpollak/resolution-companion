@@ -1,5 +1,36 @@
 [
   {
+    "version": "1.7.1",
+    "status": "released",
+    "title": "Quicker daily check-ins",
+    "summary": "Daily check-ins and note edits save less data as your history grows, with more room for Coach and a steadier calendar.",
+    "appStoreNotes": [
+      "Check-ins and note edits now save only the parts of your history that changed.",
+      "If your plans cannot load, you can try again or check for a private iCloud backup.",
+      "Coach opens with more room for your conversation and keeps replies clear of the keyboard and buttons.",
+      "The Journey calendar keeps the month and both arrows in view with larger text."
+    ],
+    "highlights": [
+      {
+        "title": "Smaller saves",
+        "description": "Updating one habit saves only what changed instead of rewriting all of your history.",
+        "availability": "Available to everyone."
+      },
+      {
+        "title": "More room for Coach",
+        "description": "Coach opens with more space for your conversation, and replies stay clear of the keyboard and buttons.",
+        "availability": "Available to everyone."
+      },
+      {
+        "title": "A calendar that stays in view",
+        "description": "The Journey calendar keeps the month and both arrows on screen, with larger text.",
+        "availability": "Available to everyone."
+      }
+    ],
+    "submittedAt": "2026-12-20",
+    "releasedAt": "2026-12-21"
+  },
+  {
     "version": "1.7.0",
     "status": "released",
     "title": "Find the steps toward your goal",

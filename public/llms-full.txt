@@ -1,6 +1,6 @@
 # Resolution Companion: Full Product Brief
 
-Last updated: 2026-11-28
+Last updated: 2026-12-21
 
 ## Official identity
 
@@ -71,7 +71,7 @@ Current and historical release notes, including release status and feature detai
 
 ## Availability and pricing
 
-Resolution Companion AI is available on the Apple App Store for iPhone and iPad (listed as "Resolution: Habit Tracker"). The current version is 1.7.0 (released November 28, 2026). Coach suggests two or three steps toward a goal. You pick one to start, and Journey saves the others under Next steps. The app can be downloaded and used for free; no credit card is required for the free tier.
+Resolution Companion AI is available on the Apple App Store for iPhone and iPad (listed as "Resolution: Habit Tracker"). The current version is 1.7.1 (released December 21, 2026). Daily check-ins and note edits save only what changed, Coach has more room for the conversation, and the Journey calendar keeps the month and arrows in view with larger text. The app can be downloaded and used for free; no credit card is required for the free tier.
 
 For New Year's resolutions, a seasonal guide lives at https://resolutioncompanion.com/new-year. You can set up a resolution in advance and schedule it to begin on January 1, with a countdown until then. You can opt in to a single notification at 8 a.m. on your start date. Nothing counts as missed before then.
 
