@@ -1,5 +1,34 @@
 [
   {
+    "version": "1.7.2",
+    "status": "released",
+    "title": "More precise taps for daily check-ins",
+    "summary": "It’s easier to pick a date, log a two-minute habit, or add a note without tapping a nearby button.",
+    "appStoreNotes": [
+      "Today and Journey reuse progress calculations when you check off a habit.",
+      "It’s easier to tap the intended date, log a two-minute habit, or add a note without hitting the control next to it."
+    ],
+    "highlights": [
+      {
+        "title": "More precise calendar taps",
+        "description": "Dates on the Journey calendar have separate touch areas, making it easier to select the right day.",
+        "availability": "Available to everyone."
+      },
+      {
+        "title": "Easier habit logging",
+        "description": "It’s easier to log the two-minute version of a habit or add a note to a completed habit without undoing it.",
+        "availability": "Available to everyone."
+      },
+      {
+        "title": "Progress updates",
+        "description": "When you check off a habit, Today and Journey reuse earlier progress calculations to keep updates quick as your history grows.",
+        "availability": "Available to everyone."
+      }
+    ],
+    "submittedAt": "2026-12-26",
+    "releasedAt": "2026-12-28"
+  },
+  {
     "version": "1.7.1",
     "status": "released",
     "title": "Quicker daily check-ins",
